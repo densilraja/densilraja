@@ -186,6 +186,27 @@ Kubernetes & Terraform
 
 ## 📌 Featured Projects
 
+### ✈️ SkyOps – Fleet Health & Maintenance Monitoring Platform
+
+`Java 21` `Spring Boot 3.5` `PostgreSQL` `Flyway` `Testcontainers` `OpenAPI` `Docker` `Kubernetes` `AWS` `Prometheus` `Grafana`
+
+A backend and DevOps platform for a fictional airline fleet: it tracks aircraft and their maintenance tasks, ingests flight hours, and works out which tasks are due or overdue.
+
+**Built so far (fleet-service)**
+- REST APIs to register, update, list and retire aircraft, with paging, status filters and validation.
+- Maintenance task scheduling and completion, with due status (`OK`, `DUE_SOON`, `OVERDUE`) calculated from date and flight-hour limits.
+- Idempotent flight ingestion that updates aircraft flight hours in a single transaction.
+- PostgreSQL schema managed by Flyway migrations; consistent Problem Details error responses.
+- Controller, service and rule tests, plus PostgreSQL integration tests with Testcontainers; Swagger UI docs.
+
+**In progress**
+- Python ingestion and alert services.
+- Docker Compose, CI/CD pipeline, Kubernetes deployment, Prometheus & Grafana monitoring, and AWS provisioning with Ansible.
+
+🔗 [View Repository (GitLab)](https://gitlab.com/densilraja/skyops)
+
+---
+
 ### 🗳️ VoteX – Secure Online Voting System
 
 `Java 21` `Spring Boot 3` `Spring Security` `JWT` `MySQL` `React 19` `Tailwind CSS` `Recharts`
