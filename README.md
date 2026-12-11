@@ -1,13 +1,16 @@
+<p align="center">
+<img src="./banner.png" alt="Densil Raja banner" width="100%"/>
+</p>
+
 <h1 align="center">👋 Hi, I'm Densil Raja</h1>
 
-<h3 align="center"> Software Engineer | Spring Boot · REST APIs · MySQL · Microservices | DevOps & Cloud</h3>
+<h3 align="center">Java Backend Developer @ Anugraha Exceed | Spring Boot · REST APIs · MySQL · Microservices | DevOps & Cloud</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00F72D&center=true&vCenter=true&width=900&lines=Java+Backend+Developer;Java+%7C+Spring+Boot+%7C+REST+APIs;Hibernate+%7C+JPA+%7C+MySQL+%7C+SQL;Microservices+%7C+AWS+%7C+Docker;Jenkins+%7C+Kubernetes+%7C+Terraform;Problem+Solving+%7C+DSA+with+Java" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F72D&center=true&vCenter=true&width=900&lines=Java+Backend+Developer;Java+%7C+Spring+Boot+%7C+REST+APIs;Hibernate+%7C+JPA+%7C+MySQL+%7C+SQL;Microservices+%7C+AWS+%7C+Docker;Jenkins+%7C+Kubernetes+%7C+Terraform;Problem+Solving+%7C+DSA+with+Java" />
 </p>
 
 <p align="center">
-<img src="./Banner"/>
 <img src="https://img.shields.io/badge/Java-Backend-orange"/>
 <img src="https://img.shields.io/badge/Graduate-2026-blue"/>
 <img src="https://img.shields.io/badge/CGPA-8.1-orange"/>
@@ -38,7 +41,7 @@
 
 **Software Engineer** focused on building reliable and scalable backend applications using **Java, Spring Boot, REST APIs, Hibernate/JPA, MySQL, and SQL**.
 
-Currently working as a **Software Engineer**, gaining practical experience in backend application development, business logic, REST APIs, database integration, debugging, testing, and enterprise Java technologies.
+Currently working as a **Java Backend Developer at Anugraha Exceed**, gaining practical experience in backend application development, business logic, REST APIs, database integration, debugging, testing, and enterprise Java technologies.
 
 I enjoy solving problems, understanding how systems work internally, and continuously improving my backend engineering skills. My current focus is on strengthening **Java, Spring Boot, SQL, RESTful API design, Microservices, system design, and scalable backend development**.
 
@@ -70,34 +73,6 @@ AWS & Cloud Infrastructure
         ↓
 Kubernetes & Terraform
 ```
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/irudhaya-densil-raja-j/">
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:densil.raja@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/densilraja">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://densilraja.github.io/portfolio-website/">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="https://leetcode.com/u/densilraja/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-</p>
 
 ---
 
@@ -211,15 +186,37 @@ Kubernetes & Terraform
 
 ## 📌 Featured Projects
 
+### ✈️ SkyOps – Fleet Health & Maintenance Monitoring Platform
+
+`Java 21` `Spring Boot 3.5` `PostgreSQL` `Flyway` `Testcontainers` `OpenAPI` `Docker` `Kubernetes` `AWS` `Prometheus` `Grafana`
+
+A backend and DevOps platform for a fictional airline fleet: it tracks aircraft and their maintenance tasks, ingests flight hours, and works out which tasks are due or overdue.
+
+**Built so far (fleet-service)**
+- REST APIs to register, update, list and retire aircraft, with paging, status filters and validation.
+- Maintenance task scheduling and completion, with due status (`OK`, `DUE_SOON`, `OVERDUE`) calculated from date and flight-hour limits.
+- Idempotent flight ingestion that updates aircraft flight hours in a single transaction.
+- PostgreSQL schema managed by Flyway migrations; consistent Problem Details error responses.
+- Controller, service and rule tests, plus PostgreSQL integration tests with Testcontainers; Swagger UI docs.
+
+**In progress**
+- Python ingestion and alert services.
+- Docker Compose, CI/CD pipeline, Kubernetes deployment, Prometheus & Grafana monitoring, and AWS provisioning with Ansible.
+
+🔗 [View Repository (GitLab)](https://gitlab.com/densilraja/skyops)
+
+---
+
 ### 🗳️ VoteX – Secure Online Voting System
 
-`Spring Boot` `MySQL` `REST APIs` `JWT` `RBAC` `Docker` `AWS`
+`Java 21` `Spring Boot 3` `Spring Security` `JWT` `MySQL` `React 19` `Tailwind CSS` `Recharts`
 
-- Developed a secure online voting platform using Spring Boot and MySQL.
-- Implemented JWT-based authentication and Role-Based Access Control.
-- Built REST APIs for users, positions, candidates, voting, and administration.
-- Containerized the backend using Docker.
-- Deployed backend infrastructure on AWS.
+- Full-stack online voting platform with a Spring Boot REST backend and a React (Vite) frontend.
+- JWT authentication with Role-Based Access Control for admins and voters.
+- Admins manage positions (elections), candidates and users, and view results, winners and turnout.
+- One vote per user per position, enforced at the database level; voting closes automatically at each position's end time.
+- Blocked users cannot log in or vote; secrets are loaded from environment variables.
+- Designed a CI/CD and AWS deployment pipeline: Jenkins → tests, SonarQube and Trivy → Docker → ECR → ALB in a VPC.
 
 🔗 [View Repository](https://github.com/densilraja/online-polling-voting-system)
 
@@ -235,18 +232,6 @@ Kubernetes & Terraform
 - Currently under active development.
 
 🔗 [View Repository](https://github.com/densilraja/Zepto-Clone-Enterprise-E-Commerce-Platform)
-
----
-
-### 🎯 Face Recognition Attendance Management System
-
-`Python` `OpenCV` `REST APIs` `SQL`
-
-- Developed an automated attendance management system using face recognition.
-- Implemented face detection and recognition using OpenCV.
-- Integrated the recognition module with a backend attendance system.
-
-🔗 [View Repository](https://github.com/densilraja/attendance-management-system-using-face-recognization-python)
 
 ---
 
