@@ -214,18 +214,6 @@ Kubernetes & Terraform
 
 ---
 
-### 🎯 Face Recognition Attendance Management System
-
-`Python` `OpenCV` `REST APIs` `SQL`
-
-- Developed an automated attendance management system using face recognition.
-- Implemented face detection and recognition using OpenCV.
-- Integrated the recognition module with a backend attendance system.
-
-🔗 [View Repository](https://github.com/densilraja/attendance-management-system-using-face-recognization-python)
-
----
-
 ## ☁️ DevOps & Cloud Learning
 
 Currently strengthening my DevOps and cloud engineering skills through hands-on projects.
