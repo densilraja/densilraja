@@ -51,7 +51,7 @@ Alongside backend engineering, I am continuously learning **DevOps and cloud tec
 - 🌱 **Currently learning:** Microservices, System Design, AWS, Kubernetes, Terraform & DevOps
 - 💻 **Core Backend:** Java, Spring Boot, REST APIs, Hibernate/JPA, JDBC, Servlets
 - ☁️ **Cloud & DevOps:** AWS, Docker, Jenkins, Linux, Kubernetes, Terraform, CI/CD
-- 🧠 **Problem Solving:** 220+ LeetCode problems solved with Java
+- 🧠 **Problem Solving:** 250+ LeetCode problems solved with Java
 - 📫 **Reach me:** densil.raja@gmail.com
 
 ---
