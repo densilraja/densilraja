@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=Lohithkumar088&label=Profile+Views&color=0e75b6&style=flat"/>
+<img src="https://komarev.com/ghpvc/?username=densilraja&label=Profile+Views&color=0e75b6&style=flat"/>
 <img src="https://img.shields.io/badge/Java-Backend-orange"/>
 <img src="https://img.shields.io/badge/Graduate-2026-blue"/>
 <img src="https://img.shields.io/badge/CGPA-8.1-orange"/>
