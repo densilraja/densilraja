@@ -133,7 +133,7 @@ Python ingestion and alert services, Docker Compose, a CI/CD pipeline, Kubernete
 
 ## 🛠️ Tech stack
 
-| | |
+| Area | Tools |
 | :--- | :--- |
 | **Languages** | `Java` `JavaScript` `Python` `SQL` |
 | **Backend** | `Spring Boot` `Spring Security` `Hibernate` `JPA` `JDBC` `Servlets` `REST APIs` `JWT` `Swagger` `Microservices` |
