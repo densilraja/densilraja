@@ -190,12 +190,13 @@ def pill(name, label, icon, color=CYAN, w=None):
 
 # ---------------------------------------------------------------- section header
 def section(name, num, title, sub):
-    W, H = 1000, 86
-    b = text(0, 40, num, "mono c b", 16)
-    b += text(38, 42, title, "sans b t", 30)
-    b += text(0, 72, sub, "sans m", 15)
-    tw = 38 + len(title) * 16.5 + 24
-    b += f'<rect x="{tw:.0f}" y="31" width="{W - tw:.0f}" height="2" rx="1" fill="url(#grad)" opacity="0.5"/>'
+    W, H = 1000, 96
+    b = panel(W, H, glow=False, grid=True)
+    b += text(32, 46, num, "mono c b", 16)
+    b += text(70, 48, title, "sans b t", 28)
+    b += text(32, 76, sub, "sans m", 14.5)
+    tw = 70 + len(title) * 15.5 + 24
+    b += f'<rect x="{tw:.0f}" y="38" width="{W - 32 - tw:.0f}" height="2" rx="1" fill="url(#grad)" opacity="0.5"/>'
     write(name, svg(W, H, b, title))
 
 
@@ -391,9 +392,10 @@ def contact():
 
 
 def footer():
-    W, H = 1000, 70
-    b = f'<rect x="0" y="20" width="{W}" height="2" rx="1" fill="url(#grad)" opacity="0.5"/>'
-    b += text(W / 2, 56, "Build reliable systems  •  Solve problems  •  Keep learning", "mono m", 14, "middle")
+    W, H = 1000, 64
+    b = panel(W, H, glow=False)
+    b += f'<rect x="1" y="1" width="{W-2}" height="3" rx="1.5" fill="url(#grad)" opacity="0.7"/>'
+    b += text(W / 2, 38, "Build reliable systems  •  Solve problems  •  Keep learning", "mono m", 14, "middle")
     write("footer.svg", svg(W, H, b, "Build reliable systems, solve problems, keep learning"))
 
 
