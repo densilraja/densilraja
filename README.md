@@ -52,10 +52,7 @@ Day to day I work on business logic, REST APIs, database integration, debugging,
   </tr>
 </table>
 
-```text
-Java → Spring Boot → JPA & SQL → Microservices → Docker & CI/CD → AWS → Kubernetes & Terraform
- ✅        ✅            ✅          🔄 now          🔄 now         🔄 now        ⏭️ next
-```
+**Roadmap:** ✅ Java → ✅ Spring Boot → ✅ JPA & SQL → 🔄 Microservices → 🔄 Docker & CI/CD → 🔄 AWS → ⏭️ Kubernetes & Terraform
 
 ## 💼 Experience
 
