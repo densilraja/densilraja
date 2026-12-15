@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-label="Densil Raja, Java Backend Developer">
+  <title>Densil Raja, Java Backend Developer</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#151B3A"/>
+    </linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1000" height="230" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .name { font: 700 58px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; fill: #fff; }
+    .role { font: 500 18px 'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace; fill: #A5F3FC; }
+    @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    .w1 { animation: drift 9s linear infinite; }
+    .w2 { animation: drift 14s linear infinite reverse; }
+    .w3 { animation: drift 20s linear infinite; }
+    @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-1000px); } }
+    @media (prefers-reduced-motion: reduce) { .w1, .w2, .w3 { animation: none; } .name, .role { animation: none; opacity: 1; } }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="230" fill="url(#bg)"/>
+    <g class="w3" opacity="0.18">
+      <path d="M0 170 Q125 130 250 170 T500 170 T750 170 T1000 170 T1250 170 T1500 170 T1750 170 T2000 170 V230 H0Z" fill="url(#w)"/>
+    </g>
+    <g class="w2" opacity="0.28">
+      <path d="M0 185 Q125 155 250 185 T500 185 T750 185 T1000 185 T1250 185 T1500 185 T1750 185 T2000 185 V230 H0Z" fill="url(#w)"/>
+    </g>
+    <g class="w1" opacity="0.55">
+      <path d="M0 200 Q125 180 250 200 T500 200 T750 200 T1000 200 T1250 200 T1500 200 T1750 200 T2000 200 V230 H0Z" fill="url(#w)"/>
+    </g>
+    <text class="name" x="500" y="98" text-anchor="middle">Densil Raja</text>
+    <text class="role" x="500" y="134" text-anchor="middle">Java Backend Developer · Spring Boot · DevOps</text>
+  </g>
+</svg>

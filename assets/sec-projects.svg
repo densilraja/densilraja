@@ -1,28 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="96" viewBox="0 0 1000 96" role="img" aria-label="Featured projects"><title>Featured projects</title>
-<style>
-  .sans { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
-  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, 'DejaVu Sans Mono', monospace; }
-  .t { fill: #E6EDF7; } .m { fill: #94A3B8; } .d { fill: #64748B; }
-  .c { fill: #22D3EE; } .v { fill: #A78BFA; } .g { fill: #34D399; }
-  .o { fill: #F59E0B; } .p { fill: #F472B6; }
-  .b { font-weight: 700; } .sb { font-weight: 600; }
-  .fade { animation: fade 1s ease-out both; }
-  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
-</style>
-<defs>
-  <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA"/>
-  </linearGradient>
-  <linearGradient id="gradv" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA"/>
-  </linearGradient>
-  <radialGradient id="glow1" cx="0.12" cy="0.1" r="0.6">
-    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.18"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="glow2" cx="0.92" cy="0.95" r="0.6">
-    <stop offset="0" stop-color="#A78BFA" stop-opacity="0.18"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
-  </radialGradient>
-  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-    <path d="M28 0H0V28" fill="none" stroke="#1B2742" stroke-width="1"/>
-  </pattern>
-</defs><rect x="0.5" y="0.5" width="999" height="95" rx="18" fill="#0B1020" stroke="#22304D"/><rect x="1" y="1" width="998" height="94" rx="18" fill="url(#grid)" opacity="0.55"/><text x="32" y="46" class="mono c b" font-size="16" text-anchor="start" >03</text><text x="70" y="48" class="sans b t" font-size="28" text-anchor="start" >Featured projects</text><text x="32" y="76" class="sans m" font-size="14.5" text-anchor="start" >Things I've built end to end.</text><rect x="358" y="38" width="610" height="2" rx="1" fill="url(#grad)" opacity="0.5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="92" viewBox="0 0 1000 92" role="img" aria-label="03 Featured projects"><title>03 Featured projects</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1B2742" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; } .mono { font-family: 'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace; }
+    .sweep { animation: sweep 3.2s ease-in-out infinite; }
+    @keyframes sweep { from { transform: translateX(-160px); } to { transform: translateX(1000px); } }
+    .blink { animation: blink 1.6s ease-in-out infinite; }
+    @keyframes blink { 50% { opacity: .25; } }
+    @media (prefers-reduced-motion: reduce) { .sweep, .blink { animation: none; } }
+  </style><clipPath id="c"><rect width="1000" height="92" rx="16"/></clipPath><g clip-path="url(#c)">
+  <rect x=".5" y=".5" width="999" height="91" rx="16" fill="#0B1020" stroke="#22304D"/>
+  <rect x="1" y="1" width="998" height="90" rx="16" fill="url(#grid)" opacity=".6"/>
+  <rect x="0" y="0" width="5" height="92" rx="2" fill="url(#g)"/>
+  <g class="in">
+    <text x="28" y="44" class="mono" font-size="15" font-weight="700" fill="#22D3EE">03</text>
+    <text x="64" y="46" class="sans" font-size="28" font-weight="700" fill="#E6EDF7">Featured projects</text>
+  </g>
+  <text x="28" y="74" class="sans in2" font-size="14.5" fill="#94A3B8">Things I've designed and built end to end.</text>
+  <g>
+    <rect x="350" y="37" width="622" height="2" rx="1" fill="url(#g)" opacity=".45"/>
+    <svg x="350" y="33" width="622" height="10" overflow="hidden">
+      <rect class="sweep" x="0" y="4" width="160" height="2" fill="url(#sweep)"/>
+    </svg>
+  </g></g></svg>

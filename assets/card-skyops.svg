@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img" aria-label="SkyOps: Fleet health &amp; maintenance monitoring platform"><title>SkyOps: Fleet health &amp; maintenance monitoring platform</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1B2742" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; } .mono { font-family: 'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace; }
+    .sweep { animation: sweep 3.2s ease-in-out infinite; }
+    @keyframes sweep { from { transform: translateX(-160px); } to { transform: translateX(1000px); } }
+    .blink { animation: blink 1.6s ease-in-out infinite; }
+    @keyframes blink { 50% { opacity: .25; } }
+    @media (prefers-reduced-motion: reduce) { .sweep, .blink { animation: none; } }
+  </style><clipPath id="c"><rect width="1000" height="120" rx="16"/></clipPath><g clip-path="url(#c)">
+  <rect x=".5" y=".5" width="999" height="119" rx="16" fill="#0B1020" stroke="#22304D"/>
+  <rect x="1" y="1" width="998" height="118" rx="16" fill="url(#grid)" opacity=".5"/>
+  <circle cx="940" cy="-10" r="140" fill="#F59E0B" opacity=".08"/>
+  <rect x="28" y="28" width="64" height="64" rx="16" fill="#F59E0B" fill-opacity=".12" stroke="#F59E0B" stroke-opacity=".5"/>
+  <text x="60" y="71" text-anchor="middle" font-size="30">✈️</text>
+  <g class="in">
+    <text x="116" y="62" class="sans" font-size="34" font-weight="700" fill="url(#g)">SkyOps</text>
+  </g>
+  <text x="117" y="90" class="sans in2" font-size="16" fill="#CBD5E1">Fleet health &amp; maintenance monitoring platform</text>
+  <g transform="translate(844 46)">
+    <rect width="128" height="28" rx="14" fill="#F59E0B" fill-opacity=".12" stroke="#F59E0B" stroke-opacity=".55"/>
+    <circle class="blink" cx="15" cy="14" r="4" fill="#F59E0B"/>
+    <text x="26" y="18.5" class="mono" font-size="12" font-weight="700" fill="#F59E0B" letter-spacing="1">IN PROGRESS</text>
+  </g></g></svg>
