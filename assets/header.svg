@@ -12,8 +12,8 @@
     <clipPath id="clip"><rect width="1000" height="230" rx="18"/></clipPath>
   </defs>
   <style>
-    .name { font: 700 58px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; fill: #fff; animation: up 1s .2s ease-out both; }
-    .role { font: 500 18px 'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace; fill: #A5F3FC; animation: up 1s .7s ease-out both; }
+    .name { font: 700 58px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; fill: #fff; }
+    .role { font: 500 18px 'JetBrains Mono', Consolas, Menlo, 'DejaVu Sans Mono', monospace; fill: #A5F3FC; }
     @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
     .w1 { animation: drift 9s linear infinite; }
     .w2 { animation: drift 14s linear infinite reverse; }

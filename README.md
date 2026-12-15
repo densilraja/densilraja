@@ -15,17 +15,18 @@
 </p>
 
 <p align="center">
-  <a href="#-about-me">About</a> •
-  <a href="#-experience">Experience</a> •
-  <a href="#-featured-projects">Projects</a> •
-  <a href="#️-tech-stack">Tech stack</a> •
-  <a href="#-github-activity">Activity</a> •
-  <a href="#-lets-connect">Contact</a>
+  <a href="#about">About</a> •
+  <a href="#experience">Experience</a> •
+  <a href="#projects">Projects</a> •
+  <a href="#skills">Tech stack</a> •
+  <a href="#activity">Activity</a> •
+  <a href="#contact">Contact</a>
 </p>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 👋 About me
+<a name="about"></a>
+<img src="./assets/sec-about.svg" width="100%" alt="01 About me"/>
 
 I'm a **Java Backend Developer at Anugraha Exceed** who enjoys the parts of an application most people never see: clean APIs, correct data, and services that keep running when traffic doesn't behave.
 
@@ -54,7 +55,10 @@ Day to day I work on business logic, REST APIs, database integration, debugging,
 
 **Roadmap:** ✅ Java → ✅ Spring Boot → ✅ JPA & SQL → 🔄 Microservices → 🔄 Docker & CI/CD → 🔄 AWS → ⏭️ Kubernetes & Terraform
 
-## 💼 Experience
+<br/>
+
+<a name="experience"></a>
+<img src="./assets/sec-experience.svg" width="100%" alt="02 Experience"/>
 
 | When | Role | Company |
 | :--- | :--- | :--- |
@@ -80,9 +84,13 @@ Day to day I work on business logic, REST APIs, database integration, debugging,
 
 </details>
 
-## 🚀 Featured projects
+<br/>
 
-### ✈️ [SkyOps](https://gitlab.com/densilraja/skyops) · fleet health & maintenance platform `in progress`
+<a name="projects"></a>
+<img src="./assets/sec-projects.svg" width="100%" alt="03 Featured projects"/>
+
+<a href="https://gitlab.com/densilraja/skyops"><img src="./assets/card-skyops.svg" width="100%" alt="SkyOps: fleet health and maintenance monitoring platform (in progress)"/></a>
+
 
 Tracks aircraft and their maintenance tasks for a fictional airline, ingests flight hours, and works out which tasks are due or overdue.
 
@@ -100,7 +108,10 @@ Python ingestion and alert services, Docker Compose, a CI/CD pipeline, Kubernete
 
 `Java 21` `Spring Boot 3.5` `PostgreSQL` `Flyway` `Testcontainers` `OpenAPI` `Docker` `Kubernetes` `AWS`
 
-### 🗳️ [VoteX](https://github.com/densilraja/online-polling-voting-system) · secure online voting system
+<br/>
+
+<a href="https://github.com/densilraja/online-polling-voting-system"><img src="./assets/card-votex.svg" width="100%" alt="VoteX: secure online voting system"/></a>
+
 
 - JWT authentication with role-based access for admins and voters
 - Admins manage elections, candidates and users, and see results, winners and turnout
@@ -109,7 +120,10 @@ Python ingestion and alert services, Docker Compose, a CI/CD pipeline, Kubernete
 
 `Java 21` `Spring Boot 3` `Spring Security` `JWT` `MySQL` `React 19` `Tailwind CSS`
 
-### 🛒 [Zepto Clone](https://github.com/densilraja/Zepto-Clone-Enterprise-E-Commerce-Platform) · enterprise e-commerce platform `active`
+<br/>
+
+<a href="https://github.com/densilraja/Zepto-Clone-Enterprise-E-Commerce-Platform"><img src="./assets/card-zepto.svg" width="100%" alt="Zepto Clone: enterprise e-commerce platform (active)"/></a>
+
 
 - Spring Boot backend and React frontend, run together with Docker Compose
 - JWT authentication and product module done; more modules in progress
@@ -131,7 +145,16 @@ Python ingestion and alert services, Docker Compose, a CI/CD pipeline, Kubernete
 
 </details>
 
-## 🛠️ Tech stack
+<br/>
+
+<a name="skills"></a>
+<img src="./assets/sec-skills.svg" width="100%" alt="04 Tech stack"/>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,mongodb,redis,js,python,react&perline=9" alt="Java, Spring, MySQL, PostgreSQL, MongoDB, Redis, JavaScript, Python, React"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=docker,jenkins,githubactions,aws,linux,nginx,kubernetes,terraform,git&perline=9" alt="Docker, Jenkins, GitHub Actions, AWS, Linux, Nginx, Kubernetes, Terraform, Git"/>
+</p>
 
 | Area | Tools |
 | :--- | :--- |
@@ -154,7 +177,10 @@ Python ingestion and alert services, Docker Compose, a CI/CD pipeline, Kubernete
 
 </details>
 
-## 📊 GitHub activity
+<br/>
+
+<a name="activity"></a>
+<img src="./assets/sec-activity.svg" width="100%" alt="05 GitHub activity"/>
 
 <p align="center">
   <picture>
@@ -172,7 +198,10 @@ Python ingestion and alert services, Docker Compose, a CI/CD pipeline, Kubernete
   <img src="https://leetcard.jacoblin.cool/densilraja?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode stats"/>
 </p>
 
-## 📫 Let's connect
+<br/>
+
+<a name="contact"></a>
+<img src="./assets/sec-contact.svg" width="100%" alt="06 Let's connect"/>
 
 Open to conversations about **Java backend, Spring Boot and DevOps** work. The quickest way to reach me is **[densil.raja@gmail.com](mailto:densil.raja@gmail.com)**, or say hi on [LinkedIn](https://www.linkedin.com/in/irudhaya-densil-raja-j/).
 
