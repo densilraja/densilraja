@@ -184,8 +184,8 @@ Python ingestion and alert services, Docker Compose, a CI/CD pipeline, Kubernete
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/densilraja/densilraja/output/github-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/densilraja/densilraja/output/github-snake.svg" width="100%" alt="Contribution graph being eaten by a snake"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/densilraja/densilraja/output/github-snake-dark.svg?v=2"/>
+    <img src="https://raw.githubusercontent.com/densilraja/densilraja/output/github-snake.svg?v=2" width="100%" alt="Contribution graph being eaten by a snake"/>
   </picture>
 </p>
 
