@@ -264,7 +264,7 @@ def experience():
     interns = [
         ("DevOps Intern", "JSpiders", "2026", "CI/CD · Docker · Jenkins · AWS", CYAN),
         ("Java Full Stack Intern", "JSpiders", "2026", "Spring Boot · REST · Hibernate", CYAN),
-        ("AI Intern", "Devadas Technologies", "2025", "Face-recognition attendance", VIOLET),
+        ("AI Intern", "Dewdas Technologies", "2025", "Face-recognition attendance", VIOLET),
         ("Software Engineer Intern", "HCLTech", "2025", "Software engineering practices", VIOLET),
         ("RPA Intern", "Infosys", "2025", "Robotic process automation", PINK),
         ("AI Intern", "Edunet Foundation", "2025", "AI foundations", PINK),
@@ -367,7 +367,7 @@ def certs():
     W, H = 1000, 210
     b = panel(W, H)
     items = [("Java Full Stack Development Internship", "JSpiders", CYAN),
-             ("AI Internship", "Devadas Technologies", VIOLET),
+             ("AI Internship", "Dewdas Technologies", VIOLET),
              ("Python Developer Internship", "HCLTech", GREEN),
              ("Connecting to a MongoDB Database", "MongoDB", ORANGE),
              ("C Programming", "Bharathidasan University", PINK)]

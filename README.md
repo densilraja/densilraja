@@ -33,7 +33,7 @@
 <a name="experience"></a>
 <img src="./assets/sec-experience.svg" width="100%" alt="02 Experience"/>
 
-<img src="./assets/experience.svg" width="100%" alt="Java Backend Developer at Anugraha Exceed (2026 to present). Internships: DevOps Intern and Java Full Stack Intern at JSpiders (2026); AI Intern at Devadas Technologies, Software Engineer Intern at HCLTech, RPA Intern at Infosys and AI Intern at Edunet Foundation (2025)."/>
+<img src="./assets/experience.svg" width="100%" alt="Java Backend Developer at Anugraha Exceed (2026 to present). Internships: DevOps Intern and Java Full Stack Intern at JSpiders (2026); AI Intern at Dewdas Technologies, Software Engineer Intern at HCLTech, RPA Intern at Infosys and AI Intern at Edunet Foundation (2025)."/>
 
 <br/><br/>
 
@@ -52,7 +52,7 @@
   <a href="https://github.com/densilraja/Employee-Management-System-FullStack">Employee Management System</a> ·
   <a href="https://github.com/densilraja/Spring_Deploy_EC2_VPC_Jenkins">Spring Boot on AWS EC2 + Jenkins</a> ·
   <a href="https://github.com/densilraja/leetcode-solutions-java">LeetCode solutions in Java</a> ·
-  <a href="https://github.com/densilraja/portfolio-website">Portfolio website</a>
+  <a href="https://densilraja.github.io/portfolio-website/">Portfolio website</a>
 </p>
 
 <br/>
@@ -66,7 +66,7 @@
 
 <img src="./assets/sec-certs.svg" width="100%" alt="05 Certifications"/>
 
-<img src="./assets/certifications.svg" width="100%" alt="Java Full Stack Development Internship (JSpiders), AI Internship (Devadas Technologies), Python Developer Internship (HCLTech), Connecting to a MongoDB Database (MongoDB), C Programming (Bharathidasan University)."/>
+<img src="./assets/certifications.svg" width="100%" alt="Java Full Stack Development Internship (JSpiders), AI Internship (Dewdas Technologies), Python Developer Internship (HCLTech), Connecting to a MongoDB Database (MongoDB), C Programming (Bharathidasan University)."/>
 
 <br/><br/>
 
